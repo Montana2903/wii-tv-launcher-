@@ -66,15 +66,15 @@
         </activity>
 
         <!-- The home screen, in the style of the old console channel menu. -->
-        <activity
-            android:name=".WiiMenuActivity"
-            android:exported="true"
-            android:launchMode="singleTask"
-            android:stateNotNeeded="true"
-            android:excludeFromRecents="true"
-            android:clearTaskOnLaunch="true"
-            android:configChanges="orientation|screenSize|keyboard|keyboardHidden|uiMode"
-            android:screenOrientation="landscape">
+<activity
+    android:name=".MainActivity"
+    android:exported="false"
+    android:launchMode="singleTask"
+    android:stateNotNeeded="true"
+    android:excludeFromRecents="true"
+    android:clearTaskOnLaunch="true"
+    android:configChanges="orientation|screenSize|keyboard|keyboardHidden|uiMode"
+    android:screenOrientation="landscape" />
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.HOME" />
