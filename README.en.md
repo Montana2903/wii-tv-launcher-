@@ -147,3 +147,4 @@ Change what you like and run `launcher/build-and-install.sh` again.
 - Outfit typeface, SIL Open Font License 1.1 (`launcher/FONT-LICENSE-OFL.txt`).
 - Audio remakes: Soffizlly (2026), included with permission under the repository MIT licence.
 - MIT licence: see [LICENSE](LICENSE).
+- 
